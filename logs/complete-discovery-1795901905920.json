@@ -1,0 +1,104 @@
+{
+  "timestamp": "2026-11-28T21:38:25.920Z",
+  "totalDiscovered": 18,
+  "totalSelected": 3,
+  "finalArticle": {
+    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+    "author": "Amanda Silberling",
+    "publication": "Techcrunch",
+    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+    "contentLength": 6709
+  },
+  "discoveredArticles": [
+    {
+      "title": "Banks Have Had It Up to Here With Your AI Agent",
+      "author": "Reece Rogers",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
+      "publishedAt": "2026-11-22T11:00:00Z"
+    },
+    {
+      "title": "Why data centers are at the center of the Big Tech backlash | TechCrunch",
+      "author": "Anthony Ha",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
+      "publishedAt": "2026-11-22T18:09:31Z"
+    },
+    {
+      "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn't a virtue | TechCrunch",
+      "author": "Amanda Silberling",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "publishedAt": "2026-11-26T16:02:23Z"
+    },
+    {
+      "title": "‘Rejection Will Have Consequences’: Inside Trump’s Demands to Another Chips CEO",
+      "author": "Noah Shachtman",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/inside-trumps-demands-to-another-chips-ceo/",
+      "publishedAt": "2026-11-25T10:00:00Z"
+    },
+    {
+      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+      "author": "Sarah Perez",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+      "publishedAt": "2026-11-23T22:02:05Z"
+    },
+    {
+      "title": "TechCrunch Mobility: A/B testing robots vs. humans | TechCrunch",
+      "author": "Kirsten Korosec",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/22/techcrunch-mobility-a-b-testing-robots-vs-humans/",
+      "publishedAt": "2026-11-22T17:06:00Z"
+    },
+    {
+      "title": "Todoist confirms 6% of customers' details were stolen in data breach | TechCrunch",
+      "author": "Ivan Mehta",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/",
+      "publishedAt": "2026-11-25T14:21:41Z"
+    },
+    {
+      "title": "Inside Google’s Failure to Make Google Maps Work for Palestinians",
+      "author": "Elena DeBre, Paresh Dave, Lama Rabah",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/inside-googles-failure-to-make-google-maps-work-for-palestinians/",
+      "publishedAt": "2026-11-23T10:30:00Z"
+    },
+    {
+      "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO | TechCrunch",
+      "author": "Marina Temkin",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
+      "publishedAt": "2026-11-23T01:29:29Z"
+    },
+    {
+      "title": "Nvidia reverses course and brings Jensen Huang back as CEO | TechCrunch",
+      "author": "Kirsten Korosec",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
+      "publishedAt": "2026-11-23T14:21:59Z"
+    }
+  ],
+  "selectedArticles": [
+    {
+      "title": "Banks Have Had It Up to Here With Your AI Agent",
+      "author": "Reece Rogers",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/"
+    },
+    {
+      "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn't a virtue | TechCrunch",
+      "author": "Amanda Silberling",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+    },
+    {
+      "title": "Don’t Bring Up AI if You Want to Enjoy Your Thanksgiving",
+      "author": "Elana Klein",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving/"
+    }
+  ]
+}
