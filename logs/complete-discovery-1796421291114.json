@@ -1,0 +1,104 @@
+{
+  "timestamp": "2026-12-04T21:54:51.114Z",
+  "totalDiscovered": 19,
+  "totalSelected": 3,
+  "finalArticle": {
+    "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+    "author": "Anthony Lydgate",
+    "publication": "Wired",
+    "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+    "contentLength": 18187
+  },
+  "discoveredArticles": [
+    {
+      "title": "The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find",
+      "author": "Brian Kahn",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
+      "publishedAt": "2026-12-02T17:00:00Z"
+    },
+    {
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "author": "Anthony Lydgate",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "publishedAt": "2026-12-02T11:00:00Z"
+    },
+    {
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "author": "Miles Klee",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "publishedAt": "2026-12-01T16:08:37Z"
+    },
+    {
+      "title": "The 15 Best Books on Kindle+ Right Now",
+      "author": "Jennifer M. Wood",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-best-books-on-kindle-plus/",
+      "publishedAt": "2026-12-02T11:30:00Z"
+    },
+    {
+      "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+      "author": "Matt Burgess",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+      "publishedAt": "2026-11-29T11:00:00Z"
+    },
+    {
+      "title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity' | TechCrunch",
+      "author": "Amanda Silberling",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "publishedAt": "2026-12-02T20:49:28Z"
+    },
+    {
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties | TechCrunch",
+      "author": "Rebecca Bellan",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "publishedAt": "2026-12-03T15:49:22Z"
+    },
+    {
+      "title": "India leads Soket's $27M round after VCs balked at its AI model ambitions | TechCrunch",
+      "author": "Jagmeet Singh",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "publishedAt": "2026-12-01T08:31:32Z"
+    },
+    {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "author": "Emily Mullin",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "publishedAt": "2026-12-01T20:42:45Z"
+    },
+    {
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "author": "Jason Parham",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "publishedAt": "2026-12-03T14:00:00Z"
+    }
+  ],
+  "selectedArticles": [
+    {
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "author": "Anthony Lydgate",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/"
+    },
+    {
+      "title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity' | TechCrunch",
+      "author": "Amanda Silberling",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+    },
+    {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "author": "Emily Mullin",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+    }
+  ]
+}
