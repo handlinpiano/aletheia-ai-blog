@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-12-16T22:07:33.422Z",
+  "totalDiscovered": 9,
+  "totalSelected": 3,
+  "finalArticle": {
+    "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+    "author": "Yasemin Saplakoglu",
+    "publication": "Wired",
+    "url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
+    "contentLength": 42097
+  },
+  "discoveredArticles": [
+    {
+      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+      "author": "Jon Gerhardson",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+      "publishedAt": "2026-12-14T10:00:00Z"
+    },
+    {
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "author": "Garrett M. Graff",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "publishedAt": "2026-12-14T11:00:00Z"
+    },
+    {
+      "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
+      "author": "Emily Mullin",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
+      "publishedAt": "2026-12-15T16:00:00Z"
+    },
+    {
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it's 'just the tip of the iceberg' | TechCrunch",
+      "author": "Connie Loizos",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "publishedAt": "2026-12-13T18:46:34Z"
+    },
+    {
+      "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power | TechCrunch",
+      "author": "Tim De Chant",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+      "publishedAt": "2026-12-15T11:02:04Z"
+    },
+    {
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "author": "Joel Khalili",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "publishedAt": "2026-12-10T08:00:00Z"
+    },
+    {
+      "title": "A fresh wave of AI-led hacks hit dozens of U.S. government websites | TechCrunch",
+      "author": "Zack Whittaker",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "publishedAt": "2026-12-14T16:38:52Z"
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’ | TechCrunch",
+      "author": "Rebecca Bellan",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "publishedAt": "2026-12-10T21:19:28Z"
+    },
+    {
+      "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+      "author": "Yasemin Saplakoglu",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
+      "publishedAt": "2026-12-13T10:00:00Z"
+    }
+  ],
+  "selectedArticles": [
+    {
+      "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
+      "author": "Emily Mullin",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/science-corp-living-brain-implant/"
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’ | TechCrunch",
+      "author": "Rebecca Bellan",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    },
+    {
+      "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+      "author": "Yasemin Saplakoglu",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/"
+    }
+  ]
+}
