@@ -1,0 +1,104 @@
+{
+  "timestamp": "2026-12-22T20:18:05.882Z",
+  "totalDiscovered": 10,
+  "totalSelected": 3,
+  "finalArticle": {
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "author": "Rebecca Bellan",
+    "publication": "Techcrunch",
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "contentLength": 6252
+  },
+  "discoveredArticles": [
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "author": "Reece Rogers",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "publishedAt": "2026-12-20T10:30:00Z"
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI | TechCrunch",
+      "author": "Ivan Mehta",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "publishedAt": "2026-12-16T14:04:17Z"
+    },
+    {
+      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "author": null,
+      "source": "Wired",
+      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "publishedAt": "2026-12-17T11:45:00Z"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model | TechCrunch",
+      "author": "Lucas Ropek",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "publishedAt": "2026-12-16T22:02:01Z"
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video | TechCrunch",
+      "author": "Kate Park",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "publishedAt": "2026-12-17T04:53:24Z"
+    },
+    {
+      "title": "A Fusion Company Put Its Power Plant Design Through Peer Review",
+      "author": "Brian Kahn",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
+      "publishedAt": "2026-12-18T10:00:00Z"
+    },
+    {
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "author": "Tim De Chant",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "publishedAt": "2026-12-17T16:02:01Z"
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence. | TechCrunch",
+      "author": "Rebecca Bellan",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "publishedAt": "2026-12-21T16:42:11Z"
+    },
+    {
+      "title": "Cybersecurity leaders are not alright | TechCrunch",
+      "author": "Zack Whittaker",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+      "publishedAt": "2026-12-17T13:45:50Z"
+    },
+    {
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business | TechCrunch",
+      "author": "Kirsten Korosec",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "publishedAt": "2026-12-20T17:09:24Z"
+    }
+  ],
+  "selectedArticles": [
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "author": "Reece Rogers",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model | TechCrunch",
+      "author": "Lucas Ropek",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence. | TechCrunch",
+      "author": "Rebecca Bellan",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+    }
+  ]
+}
